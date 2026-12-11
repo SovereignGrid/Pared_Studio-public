@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0.0",
+  "hardware": {
+    "app_name": "ParedStudio",
+    "app_version": "1.0.0",
+    "timestamp_utc": "2026-12-09T10:45:14.456033+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.10",
+    "pyside6_version": "6.8.3",
+    "ffmpeg_version": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "cpu_name": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "cpu_physical_cores": 6,
+    "cpu_logical_threads": 12,
+    "total_ram_gb": 15.87,
+    "gpu_name": "NVIDIA GeForce GTX 1650 Ti",
+    "gpu_vram_gb": 4.0,
+    "gpu_driver_version": "617.42",
+    "compute_mode": "CPU Mode (int8)",
+    "cuda_available": false,
+    "recommended_model": "small.en",
+    "recommended_compute_type": "int8",
+    "fallback_reason": "NVIDIA GeForce GTX 1650 Ti (4.0 GB VRAM) detected, but required CUDA 12 / cuDNN 9 runtime libraries are missing (cublas64_12.dll, cublasLt64_12.dll, cudnn_ops64_9.dll, cudnn_cnn64_9.dll); falling back to CPU int8."
+  },
+  "longform_matrix": [
+    {
+      "scenario_id": "4k_30m_23976",
+      "label": "30m 4K 23.976fps NDF",
+      "resolution": "3840x2160",
+      "fps": "24000/1001",
+      "fps_float": 23.976,
+      "is_vfr": false,
+      "timecode": "01:00:00:00",
+      "drop_frame": false,
+      "source_frames": 43920,
+      "source_duration_sec": 1831.83,
+      "source_file_mb": 28.57,
+      "transcript_segments": 608,
+      "word_count": 8071,
+      "cut_count": 544,
+      "cut_breakdown": {
+        "silence": 290,
+        "bad_take": 218,
+        "filler": 36
+      },
+      "kept_clip_count": 431,
+      "kept_frames": 24653,
+      "kept_duration_sec": 1028.24,
+      "marker_count": 21,
+      "timings": {
+        "probe_ms": 86.44,
+        "audio_extract_sec": 1.316,
+        "silence_detect_sec": 0.34,
+        "transcript_analyze_sec": 0.405,
+        "cut_plan_merge_ms": 250.79,
+        "fcpxml_export_ms": 22.28,
+        "premiere_xml_export_ms": 95.46,
+        "mp4_export_sec": 235.3,
+        "mp4_export_scope": "full_timeline",
+        "mp4_preset": "ultrafast"
+      },
+      "peak_memory_mb": {
+        "python_rss_mb": 59.4,
+        "ffmpeg_rss_mb": 1178.5
+      },
+      "verification": {
+        "fcpxml": {
+          "clip_count": 431,
+          "timeline_frames": 24653,
+          "marker_count": 20,
+          "frame_aligned": true,
+          "gap_frames": 0
+        },
+        "premiere_xml": {
+          "clip_count": 431,
+          "audio_tracks": 2,
+          "timeline_frames": 24653,
+          "marker_count": 20,
+          "gap_frames": 0
+        },
+        "mp4_sync": {
+          "video_frames": 24653,
+          "expected_frames": 24653,
+          "video_duration_sec": 1028.235542,
+          "audio_duration_sec": 1028.235542,
+          "av_duration_delta_ms": 0.0,
+          "av_pts_start_delta_ms": 0.0,
+          "sync_drift_frames": 0.0,
+          "zero_frame_drift_verified": true
+        },
+        "mp4_output_mb": 25.85,
+        "mp4_was_truncated": false,
+        "orphan_ffmpeg_processes": 0
+      }
+    },
+    {
+      "scenario_id": "4k_30m_2997df",
+      "label": "30m 4K 29.97fps DF",
+      "resolution": "3840x2160",
+      "fps": "30000/1001",
+      "fps_float": 29.97,
+      "is_vfr": false,
+      "timecode": "01:00:00;00",
+      "drop_frame": true,
+      "source_frames": 54180,
+      "source_duration_sec": 1807.81,
+      "source_file_mb": 28.94,
+      "transcript_segments": 600,
+      "word_count": 7967,
+      "cut_count": 536,
+      "cut_breakdown": {
+        "silence": 285,
+        "bad_take": 215,
+        "filler": 36
+      },
+      "kept_clip_count": 427,
+      "kept_frames": 30427,
+      "kept_duration_sec": 1015.25,
+      "marker_count": 22,
+      "timings": {
+        "probe_ms": 83.53,
+        "audio_extract_sec": 1.285,
+        "silence_detect_sec": 0.318,
+        "transcript_analyze_sec": 0.405,
+        "cut_plan_merge_ms": 278.74,
+        "fcpxml_export_ms": 14.01,
+        "premiere_xml_export_ms": 95.74,
+        "mp4_export_sec": 52.17,
+        "mp4_export_scope": "trial_cap_180s",
+        "mp4_preset": "ultrafast"
+      },
+      "peak_memory_mb": {
+        "python_rss_mb": 140.9,
+        "ffmpeg_rss_mb": 1172.3
+      },
+      "verification": {
+        "fcpxml": {
+          "clip_count": 427,
+          "timeline_frames": 30427,
+          "marker_count": 22,
+          "frame_aligned": true,
+          "gap_frames": 0
+        },
+        "premiere_xml": {
+          "clip_count": 427,
+          "audio_tracks": 2,
+          "timeline_frames": 30427,
+          "marker_count": 22,
+          "gap_frames": 0
+        },
+        "mp4_sync": {
+          "video_frames": 5394,
+          "expected_frames": 5394,
+          "video_duration_sec": 179.9798,
+          "audio_duration_sec": 179.979792,
+          "av_duration_delta_ms": -0.008,
+          "av_pts_start_delta_ms": 0.0,
+          "sync_drift_frames": 0.0002,
+          "zero_frame_drift_verified": true
+        },
+        "mp4_output_mb": 4.66,
+        "mp4_was_truncated": true,
+        "orphan_ffmpeg_processes": 0
+      }
+    },
+    {
+      "scenario_id": "1080p_30m_60fps",
+      "label": "30m 1080p 60fps CFR",
+      "resolution": "1920x1080",
+      "fps": "60",
+      "fps_float": 60.0,
+      "is_vfr": false,
+      "timecode": "00:00:00:00",
+      "drop_frame": false,
+      "source_frames": 108000,
+      "source_duration_sec": 1800.0,
+      "source_file_mb": 26.46,
+      "transcript_segments": 600,
+      "word_count": 7967,
+      "cut_count": 528,
+      "cut_breakdown": {
+        "silence": 277,
+        "bad_take": 215,
+        "filler": 36
+      },
+      "kept_clip_count": 417,
+      "kept_frames": 61612,
+      "kept_duration_sec": 1026.87,
+      "marker_count": 21,
+      "timings": {
+        "probe_ms": 81.75,
+        "audio_extract_sec": 1.322,
+        "silence_detect_sec": 0.322,
+        "transcript_analyze_sec": 0.423,
+        "cut_plan_merge_ms": 244.43,
+        "fcpxml_export_ms": 13.38,
+        "premiere_xml_export_ms": 93.04,
+        "mp4_export_sec": 143.78,
+        "mp4_export_scope": "full_timeline",
+        "mp4_preset": "ultrafast"
+      },
+      "peak_memory_mb": {
+        "python_rss_mb": 113.1,
+        "ffmpeg_rss_mb": 351.4
+      },
+      "verification": {
+        "fcpxml": {
+          "clip_count": 417,
+          "timeline_frames": 61612,
+          "marker_count": 21,
+          "frame_aligned": true,
+          "gap_frames": 0
+        },
+        "premiere_xml": {
+          "clip_count": 417,
+          "audio_tracks": 2,
+          "timeline_frames": 61612,
+          "marker_count": 21,
+          "gap_frames": 0
+        },
+        "mp4_sync": {
+          "video_frames": 61612,
+          "expected_frames": 61612,
+          "video_duration_sec": 1026.866667,
+          "audio_duration_sec": 1026.866667,
+          "av_duration_delta_ms": 0.0,
+          "av_pts_start_delta_ms": 0.0,
+          "sync_drift_frames": 0.0,
+          "zero_frame_drift_verified": true
+        },
+        "mp4_output_mb": 26.02,
+        "mp4_was_truncated": false,
+        "orphan_ffmpeg_processes": 0
+      }
+    },
+    {
+      "scenario_id": "1080p_30m_vfr",
+      "label": "30m 1080p VFR Source",
+      "resolution": "1920x1080",
+      "fps": "24",
+      "fps_float": 24.0,
+      "is_vfr": true,
+      "timecode": "00:00:00:00",
+      "drop_frame": false,
+      "source_frames": 49248,
+      "source_duration_sec": 2052.0,
+      "source_file_mb": 23.57,
+      "transcript_segments": 684,
+      "word_count": 9085,
+      "cut_count": 568,
+      "cut_breakdown": {
+        "silence": 285,
+        "bad_take": 244,
+        "filler": 39
+      },
+      "kept_clip_count": 451,
+      "kept_frames": 29132,
+      "kept_duration_sec": 1213.83,
+      "marker_count": 23,
+      "timings": {
+        "probe_ms": 80.84,
+        "audio_extract_sec": 1.361,
+        "silence_detect_sec": 0.343,
+        "transcript_analyze_sec": 0.526,
+        "cut_plan_merge_ms": 400.15,
+        "fcpxml_export_ms": 14.85,
+        "premiere_xml_export_ms": 102.04,
+        "mp4_export_sec": 12.03,
+        "mp4_export_scope": "trial_cap_180s",
+        "mp4_preset": "ultrafast"
+      },
+      "peak_memory_mb": {
+        "python_rss_mb": 67.5,
+        "ffmpeg_rss_mb": 339.7
+      },
+      "verification": {
+        "fcpxml": {
+          "clip_count": 451,
+          "timeline_frames": 29132,
+          "marker_count": 23,
+          "frame_aligned": true,
+          "gap_frames": 0
+        },
+        "premiere_xml": {
+          "clip_count": 451,
+          "audio_tracks": 2,
+          "timeline_frames": 29132,
+          "marker_count": 23,
+          "gap_frames": 0
+        },
+        "mp4_sync": {
+          "video_frames": 4320,
+          "expected_frames": 4320,
+          "video_duration_sec": 180.0,
+          "audio_duration_sec": 180.0,
+          "av_duration_delta_ms": 0.0,
+          "av_pts_start_delta_ms": 0.0,
+          "sync_drift_frames": 0.0,
+          "zero_frame_drift_verified": true
+        },
+        "mp4_output_mb": 4.18,
+        "mp4_was_truncated": true,
+        "orphan_ffmpeg_processes": 0
+      }
+    }
+  ],
+  "whisper_e2e": {
+    "source_file": "tests\\output\\fixture_messy_combo.mp4",
+    "resolution": "1920x1080",
+    "fps": "30000/1001",
+    "source_duration_sec": 68.67,
+    "kept_duration_sec": 45.88,
+    "saved_pct": 33.2,
+    "model_name": "small.en",
+    "device": "cpu",
+    "compute_type": "int8",
+    "end_to_end_analysis_sec": 15.52,
+    "real_time_factor": 0.226,
+    "speed_x_realtime": 4.43,
+    "projected_30min_analysis_min": 6.78,
+    "cut_counts": {
+      "filler": 5,
+      "silence": 5,
+      "bad_take": 2
+    },
+    "marker_count": 3,
+    "exports": {
+      "fcpxml_ms": 2.57,
+      "premiere_xml_ms": 5.49,
+      "mp4_fast_crf20_sec": 7.03,
+      "mp4_sync": {
+        "video_frames": 1375,
+        "expected_frames": 1375,
+        "video_duration_sec": 45.879167,
+        "audio_duration_sec": 45.879167,
+        "av_duration_delta_ms": 0.0,
+        "av_pts_start_delta_ms": 0.0,
+        "sync_drift_frames": 0.0,
+        "zero_frame_drift_verified": true
+      }
+    },
+    "peak_memory_mb": {
+      "python_rss_mb": 723.2,
+      "ffmpeg_rss_mb": 742.0
+    },
+    "bundle_paths": {
+      "fcpxml": "tests\\output\\nle_verify\\talking_head_demo_roughcut.fcpxml",
+      "premiere_xml": "tests\\output\\nle_verify\\talking_head_demo_roughcut.xml",
+      "mp4": "tests\\output\\nle_verify\\talking_head_demo_roughcut.mp4"
+    }
+  },
+  "ui_stress": {
+    "transcript_segments": 608,
+    "rendered_script_blocks": 969,
+    "cuts_filter_visible_blocks": 544,
+    "markers_filter_visible_blocks": 21,
+    "vfr_banner_verified": true,
+    "timings_ms": {
+      "build_script_blocks_ms": 14.84,
+      "load_plan_into_mainwindow_ms": 2851.1,
+      "filter_cuts_ms": 69.1,
+      "filter_markers_ms": 32.97,
+      "filter_all_ms": 869.18,
+      "toggle_region_override_ms": 230.51,
+      "undo_ms": 159.58,
+      "redo_ms": 208.14,
+      "scrub_and_scroll_180x_ms": 119.44
+    },
+    "peak_python_rss_mb": 296.8,
+    "qt_teardown_warnings": 0,
+    "orphan_ffmpeg_processes": 0
+  },
+  "nle_verification_bundles": {
+    "4k_30m_23976": {
+      "source_mp4": "tests\\output\\nle_verify\\4k_30m_23976_stress_source.mp4",
+      "fcpxml": "tests\\output\\nle_verify\\4k_30m_23976_roughcut.fcpxml",
+      "premiere_xml": "tests\\output\\nle_verify\\4k_30m_23976_roughcut.xml",
+      "roughcut_mp4": "tests\\output\\nle_verify\\4k_30m_23976_roughcut.mp4"
+    },
+    "talking_head_demo": {
+      "source_mp4": "tests\\output\\fixture_messy_combo.mp4",
+      "fcpxml": "tests\\output\\nle_verify\\talking_head_demo_roughcut.fcpxml",
+      "premiere_xml": "tests\\output\\nle_verify\\talking_head_demo_roughcut.xml",
+      "roughcut_mp4": "tests\\output\\nle_verify\\talking_head_demo_roughcut.mp4"
+    }
+  }
+}

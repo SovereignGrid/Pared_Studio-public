@@ -1,0 +1,55 @@
+COMMERCIAL SOFTWARE LICENSE AGREEMENT
+
+Copyright (c) 2026 Sovereign Grid. All Rights Reserved.
+
+Pared Studio ("the Software") is proprietary, closed-source commercial
+software owned by Sovereign Grid (https://sovereigngrid.app/products/pared-studio).
+
+1. GRANT OF LICENSE
+   Subject to compliance with this Agreement and our Licensing Policy
+   (https://sovereigngrid.app/legal/licensing), Sovereign Grid grants you a
+   limited, non-exclusive, non-transferable, revocable license to install and
+   use the compiled Software on Windows PCs you own or control within the seat
+   and duration limits of your tier:
+   - Free Trial ($0): Full local analysis, review, and preview with exports
+     capped at the first 3 minutes (180 seconds) per rough-cut timeline.
+   - Pared Studio Pro (Monthly): Unlimited exports during an active
+     subscription, 14-day offline grace window, up to 3 devices.
+   - Pared Studio Pro (Lifetime): Unlimited exports permanently for v1.x,
+     permanent offline activation, up to 3 devices.
+
+2. RESTRICTIONS
+   You may not:
+   (a) copy, redistribute, sublicense, rent, lease, or resell the Software or
+       your license key to any third party;
+   (b) reverse engineer, decompile, disassemble, or attempt to derive the
+       proprietary source code of the Software, except to the extent expressly
+       permitted by applicable law;
+   (c) circumvent or disable license activation, device limits, or trial
+       export controls.
+
+3. OWNERSHIP & OUTPUTS
+   Sovereign Grid retains all right, title, and interest in and to the
+   Software. You retain 100% ownership of all source videos, audio files,
+   transcripts, cut plans, and exported timelines (.fcpxml, .xml, .mp4) you
+   create with the Software.
+
+4. THIRD-PARTY COMPONENTS
+   The Software uses open-source components including standalone ffmpeg.exe and
+   ffprobe.exe (invoked strictly as separate executables via subprocess),
+   PySide6, faster-whisper, CTranslate2, Silero VAD, NumPy, RapidFuzz, and
+   huggingface_hub. Complete license notices and source references are provided
+   in docs/THIRD_PARTY_LICENSES.txt and inside the application installation
+   directory.
+
+5. POLICIES & DISCLAIMER
+   See docs/EULA_AND_PRIVACY.md and our published legal policies at
+   https://sovereigngrid.app/legal/terms, https://sovereigngrid.app/legal/privacy,
+   and https://sovereigngrid.app/legal/licensing. THE SOFTWARE IS PROVIDED
+   "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+   LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL SOVEREIGN GRID BE LIABLE FOR
+   ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF
+   THE USE OR INABILITY TO USE THE SOFTWARE.
+
+Contact: https://sovereigngrid.app/contact | info@sovereigngrid.app

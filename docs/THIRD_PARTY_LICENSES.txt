@@ -1,0 +1,163 @@
+================================================================================
+PARED STUDIO v1.0.0 — THIRD-PARTY SOFTWARE & OPEN-SOURCE LICENSES
+================================================================================
+
+Pared Studio (Copyright (c) Sovereign Grid) incorporates and distributes
+third-party open-source software components. Below are the required license
+notices, attributions, and source-code references for all bundled and runtime
+components.
+
+--------------------------------------------------------------------------------
+1. FFmpeg & FFprobe (Standalone Subprocess Notice — LGPL / GPL Compliance)
+--------------------------------------------------------------------------------
+Component:   FFmpeg (ffmpeg.exe, ffprobe.exe)
+Website:     https://ffmpeg.org/
+Build Source: Gyan.dev FFmpeg Builds — https://www.gyan.dev/ffmpeg/builds/
+Source Code: https://ffmpeg.org/download.html
+             (Corresponding source archives for Gyan.dev Windows builds are
+             published alongside each release at https://www.gyan.dev/ffmpeg/builds/)
+
+SEPARATE-PROCESS DISTRIBUTION NOTICE:
+Pared Studio invokes `ffmpeg.exe` and `ffprobe.exe` strictly as unmodified,
+standalone external executables via standard operating-system `subprocess` calls.
+Pared Studio does NOT statically or dynamically link against FFmpeg libraries
+(libavcodec, libavformat, libavutil, libavfilter, libswresample, libswscale)
+inside any Python module, C/C++ extension, or compiled binary.
+
+Depending on the bundled Windows build variant (LGPLv2.1+ or GPLv3+ with
+libx264), FFmpeg is distributed under the GNU Lesser General Public License
+(LGPL) v2.1 or later, or the GNU General Public License (GPL) v3 or later:
+  - LGPL v2.1 text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+  - GPL v3 text:    https://www.gnu.org/licenses/gpl-3.0.html
+
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+No modifications have been made to the distributed `ffmpeg.exe` or `ffprobe.exe`
+binaries. Users may freely replace `ffmpeg.exe` and `ffprobe.exe` in the Pared
+Studio installation directory with their own compatible builds.
+
+--------------------------------------------------------------------------------
+2. PySide6 / Qt for Python (LGPLv3)
+--------------------------------------------------------------------------------
+Component:   PySide6 (Qt for Python) & Qt 6 Runtime Libraries
+Copyright:   Copyright (c) The Qt Company Ltd. and contributors
+Website:     https://www.qt.io/qt-for-python
+License:     GNU Lesser General Public License v3.0 (LGPLv3)
+License URL: https://www.gnu.org/licenses/lgpl-3.0.html
+
+Pared Studio dynamically links to unmodified PySide6 / Qt 6 shared libraries.
+You may obtain the complete corresponding source code for Qt and PySide6 from
+https://download.qt.io/official_releases/qt/ and https://code.qt.io/.
+
+--------------------------------------------------------------------------------
+3. faster-whisper (MIT License)
+--------------------------------------------------------------------------------
+Component:   faster-whisper
+Copyright:   Copyright (c) 2023 SYSTRAN
+Website:     https://github.com/SYSTRAN/faster-whisper
+License:     MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+4. CTranslate2 (MIT License)
+--------------------------------------------------------------------------------
+Component:   CTranslate2
+Copyright:   Copyright (c) 2019-present OpenNMT / SYSTRAN
+Website:     https://github.com/OpenNMT/CTranslate2
+License:     MIT License (same terms as MIT License above)
+
+--------------------------------------------------------------------------------
+5. Silero VAD (MIT License)
+--------------------------------------------------------------------------------
+Component:   Silero VAD (Voice Activity Detection model & utilities)
+Copyright:   Copyright (c) 2020-present Silero Team
+Website:     https://github.com/snakers4/silero-vad
+License:     MIT License (same terms as MIT License above)
+
+--------------------------------------------------------------------------------
+6. RapidFuzz (MIT License)
+--------------------------------------------------------------------------------
+Component:   RapidFuzz
+Copyright:   Copyright (c) 2020-present Max Bachmann
+Website:     https://github.com/rapidfuzz/RapidFuzz
+License:     MIT License (same terms as MIT License above)
+
+--------------------------------------------------------------------------------
+7. NumPy (BSD 3-Clause License)
+--------------------------------------------------------------------------------
+Component:   NumPy
+Copyright:   Copyright (c) 2005-present NumPy Developers
+Website:     https://numpy.org/
+License:     BSD 3-Clause "New" or "Revised" License
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED.
+
+--------------------------------------------------------------------------------
+8. huggingface_hub (Apache License 2.0)
+--------------------------------------------------------------------------------
+Component:   huggingface_hub
+Copyright:   Copyright (c) Hugging Face, Inc.
+Website:     https://github.com/huggingface/huggingface_hub
+License:     Apache License, Version 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+this file except in compliance with the License. You may obtain a copy of the
+License at http://www.apache.org/licenses/LICENSE-2.0. Unless required by
+applicable law or agreed to in writing, software distributed under the License
+is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, either express or implied.
+
+--------------------------------------------------------------------------------
+9. Python & Python Standard Library (PSF License Version 2)
+--------------------------------------------------------------------------------
+Component:   Python Runtime & Standard Library
+Copyright:   Copyright (c) 2001-present Python Software Foundation
+Website:     https://www.python.org/
+License:     Python Software Foundation License Version 2
+License URL: https://docs.python.org/3/license.html
+
+--------------------------------------------------------------------------------
+10. OpenAI Whisper Model Weights (Downloaded On Demand — MIT License)
+--------------------------------------------------------------------------------
+Pared Studio does not bundle Whisper model weights inside its installer. When
+you choose to download a local speech model inside the application, weights are
+fetched directly to `%LOCALAPPDATA%\ParedStudio\models\` from public CTranslate2
+Whisper repositories on Hugging Face. Original OpenAI Whisper weights are
+released under the MIT License (Copyright (c) 2022 OpenAI).
+
+================================================================================
+For licensing questions or written source-code inquiries regarding bundled
+open-source components, contact Sovereign Grid at info@sovereigngrid.app or
+https://sovereigngrid.app/contact.
+================================================================================

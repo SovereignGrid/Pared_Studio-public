@@ -1,0 +1,20 @@
+# Pared Studio v1.0.0 — Cryptographic SHA-256 Checksums
+#
+# Verify the Windows installer in PowerShell before execution:
+#   Get-FileHash .\ParedStudio-Setup-v1.0.0-win64.exe -Algorithm SHA256
+#
+# Note: ParedStudio-Setup-v1.0.0-win64.exe (110,641,779 bytes / 105.52 MB) is distributed
+# as an immutable GitHub Release binary asset.
+1f5dcadee1843033bc42c27b1233cc6c60d0e7722230a45b035af3cd0f944f59  ParedStudio-Setup-v1.0.0-win64.exe
+18a981d9b0d953309245672589c78220de6e4c7d7c715df8a732a637121075ce  README.md
+cc4cde374cf1ab46bc26fdb17775e50806d59b716daa4802ba92f38fbc7aba73  LICENSE
+ea2c5e1d731cc6e0b4733d90fcd41b7a7b455d71267fa0b39111929103153be5  whitepaper/PARED_STUDIO_WHITEPAPER.pdf
+c7817ed7da7fd6cea454a33bd4e56144fd73ff4373e460420ff9d0f9d7edd4cc  whitepaper/PARED_STUDIO_WHITEPAPER.md
+5792a4003a1a96000dcb7c8252e6e837f12e3deb15b5b328f96a453abe142a92  docs/QUICK_START_GUIDE.md
+de5293f655500c6304116620601bf337d1cb2d1d19447f56a183da6b68a3e3f6  docs/NLE_IMPORT_GUIDE.md
+12ba8825116dda6f8faea2cf6d95e18475d879e5d234b76a1ead2c72bd7c0229  docs/TROUBLESHOOTING_VFR_TIMECODE.md
+ded0cd2e67b0560b117c47c800f594fbf42b69595a006fa685b292cb0d745d69  docs/FAQ_AND_TROUBLESHOOTING.md
+d44968a17d88234462af60c0ef2682a93d7792bbab771211a0c61eb37ec3c950  docs/EULA_AND_PRIVACY.md
+f1ae95b3e8aacd54851f85ccb1e265e4eec1be1d9f43ac1bb07ef9eb9b1a4ddd  docs/THIRD_PARTY_LICENSES.txt
+09e898fcad4e798ba877c89eb6c3c39b303212e3df3d90ab7668ab08338636a0  docs/benchmarks/VERIFIED_BENCHMARKS.md
+15960ca648593a01a3f2b0e69b67b8b966bec04f92003ae00904fdd34160914e  docs/benchmarks/verified_benchmarks_v1.0.0.json
