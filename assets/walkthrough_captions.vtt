@@ -1,49 +1,46 @@
 WEBVTT
 
 00:00.200 --> 00:02.150
-Pared Studio — Frame-Accurate AI Rough-Cut Engine. 100% Local and Offline.
+Pared Studio — Frame-Accurate AI Rough-Cut Engine. 100% Local & Offline.
 
-00:02.200 --> 00:06.080
-[RAW · 00:40] Most creators upgrade their camera before fixing the basics.
+00:02.200 --> 00:04.500
+Step 1 — Drop in your raw clip. Runs 100% locally with zero cloud uploads.
 
-00:06.080 --> 00:07.830
-[1.7s dead air — auto-detected for removal]
+00:04.500 --> 00:08.430
+Raw, unpared talking-head clip — watch the dead air and bad take.
 
-00:07.830 --> 00:12.450
-[Repeated bad take] First up, always lock your white balance before— sorry, let me try that again.
+00:08.430 --> 00:10.170
+1.7s of awkward dead air between takes.
 
-00:12.450 --> 00:13.000
-First up, always lock your white balance…
+00:10.170 --> 00:14.800
+Repeated bad take — normally you'd scrub and cut this by hand.
 
-00:13.000 --> 00:15.500
-[Step 1] Load raw footage into Pared Studio — 100% local and offline.
+00:14.800 --> 00:20.600
+Step 2 — Tune Strictness, Smart Cuts, Silence Cut, and Padding to match your pacing.
 
-00:15.500 --> 00:19.200
-[Step 2] Choose the Balanced preset, Smart Cuts, and local faster-whisper small.en.
+00:20.600 --> 00:23.900
+Optional Fine-Tune drawer gives exact dB threshold and millisecond control.
 
-00:19.200 --> 00:23.600
-[Step 3] Click Pare My Clip to transcribe speech and flag dead air, fillers, and bad takes locally.
+00:23.900 --> 00:28.000
+Step 3 — Choose a local Whisper model. Downloads once, runs offline forever.
 
-00:23.600 --> 00:30.500
-[Step 4] Review color-coded strikethrough cuts, [B-Roll] and [Review] markers, and waveform blocks.
+00:28.000 --> 00:33.000
+Step 4 — Local AI transcribes speech, flags pauses, fillers, bad takes, and [B-Roll] cues.
 
-00:30.500 --> 00:30.900
-[Step 5] Preview smoothly with Skip Cuts: ON.
+00:33.000 --> 00:42.200
+Step 5 — Review red strikethrough cuts and [B-Roll] markers. Click any line to toggle.
 
-00:30.900 --> 00:32.600
-[Skip Cuts Preview] …camera before fixing the basics.
+00:42.200 --> 00:47.730
+Step 6 — Toggle Skip Cuts: ON to audition your rough cut before exporting.
 
-00:32.600 --> 00:35.100
-[Skipped 6.3s dead air and bad take] First up, always lock your white balance before hitting record…
+00:47.730 --> 00:50.800
+Post-pared result — dead air, fillers, and the bad take removed automatically.
 
-00:35.100 --> 00:40.500
-[Step 6] Export frame-exact DaVinci Resolve (.fcpxml), Premiere Pro (.xml), or Cleaned MP4.
+00:50.800 --> 00:53.800
+Seamless, frame-accurate rough cut — 26.1% shorter and ready for your NLE.
 
-00:40.500 --> 00:44.080
-[PARED · 00:29] Most creators upgrade their camera before fixing the basics.
+00:53.800 --> 01:01.000
+Step 7 — Export directly to DaVinci Resolve (.fcpxml), Premiere Pro (.xml), or Cleaned MP4.
 
-00:44.080 --> 00:49.400
-[Seamless frame-exact cut] First up, always lock your white balance before hitting record, so skin tones stay consistent.
-
-00:49.600 --> 00:52.400
+01:01.100 --> 01:03.900
 Pared Studio — 26.1% time saved. DaVinci Resolve, Premiere Pro & MP4. 100% local & offline at sovereigngrid.app/products/pared-studio.
