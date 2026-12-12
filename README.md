@@ -141,7 +141,7 @@ Full telemetry tables and JSON records: [**Verified Benchmarks Report**](docs/be
 ## Technical Whitepaper &amp; Documentation Library
 
 ### Technical Whitepaper (v1.0.0)
-- [**PARED_STUDIO_WHITEPAPER.pdf**](whitepaper/PARED_STUDIO_WHITEPAPER.pdf) *(Self-contained, 11-page Obsidian-themed print-ready engineering whitepaper)*
+- [**PARED_STUDIO_WHITEPAPER.pdf**](whitepaper/PARED_STUDIO_WHITEPAPER.pdf) *(Self-contained, 11-page clean white-background print-ready engineering whitepaper)*
 - [**PARED_STUDIO_WHITEPAPER.md**](whitepaper/PARED_STUDIO_WHITEPAPER.md) *(Full Markdown edition with architecture diagram, algorithm specs, and benchmarks)*
 
 ### Bundled User &amp; Technical Guides (Included Offline Inside App via `⚙ Settings`)
