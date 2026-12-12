@@ -30,7 +30,7 @@
 
 ## 64-Second Live Walkthrough (1080p @ 60fps — RAW → Live Cut → PARED)
 
-Watch the locked **Pared Studio v1.0.0** build process a real talking-head clip (`RAW 00:40` → `PARED 00:29`, **`26.1%` time saved**) end-to-end on Windows — 100% offline with zero cloud uploads:
+Watch the locked **Pared Studio v1.0.0** build process a real talking-head clip (`RAW 00:40` → `PARED 00:29`, **`27.3%` time saved**) end-to-end on Windows — 100% offline with zero cloud uploads:
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/SovereignGrid/Pared_Studio-public/main/assets/pared_studio_walkthrough.mp4" title="Watch Pared Studio v1.0.0 — 64s Live 60fps Walkthrough (MP4)">
@@ -39,7 +39,7 @@ Watch the locked **Pared Studio v1.0.0** build process a real talking-head clip 
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/SovereignGrid/Pared_Studio-public/main/assets/pared_studio_walkthrough.mp4"><strong>▶ Watch / Download Walkthrough MP4 (1080p @ 60fps · 8.93 MB)</strong></a>
+  <a href="https://raw.githubusercontent.com/SovereignGrid/Pared_Studio-public/main/assets/pared_studio_walkthrough.mp4"><strong>▶ Watch / Download Walkthrough MP4 (1080p @ 60fps · 8.98 MB)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SovereignGrid/Pared_Studio-public/blob/main/assets/pared_studio_walkthrough.mp4"><strong>View on GitHub</strong></a>
   &nbsp;&middot;&nbsp;
