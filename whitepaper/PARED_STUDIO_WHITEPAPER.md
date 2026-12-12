@@ -6,8 +6,8 @@
 
 **Document Version:** `1.0.0` · **Release Date:** December 2026 · **Publisher:** Sovereign Grid  
 **Target Platform:** Windows 10 / Windows 11 (64-bit Desktop) · **Runtime Stack:** Python 3.12 · PySide6 6.8.3 · `faster-whisper` / CTranslate2 `int8` · Standalone FFmpeg 9.1  
-**Locked Binary Provenance:** `ParedStudio-Setup-v1.0.0-win64.exe` (`110,641,779` bytes / `105.52 MB`)  
-**SHA-256 Checksum:** `1f5dcadee1843033bc42c27b1233cc6c60d0e7722230a45b035af3cd0f944f59`
+**Locked Binary Provenance:** `ParedStudio-Setup-v1.0.0-win64.exe` (`110,649,258` bytes / `105.52 MB`)  
+**SHA-256 Checksum:** `d42dcf30c808f7bd8dfac435516555013681acaf707752fa40c69411b1de42e8`
 
 ---
 
@@ -41,7 +41,7 @@ Rather than forcing creators into an opaque browser editor or baking destructive
 1. **Zero Cloud Media Ingestion:** Original video files, extracted audio buffers, Whisper transcripts, cut plans, and exported timelines never leave the user's Windows PC.
 2. **Non-Destructive NLE-Native Sidecars:** Primary outputs are kilobyte-scale DaVinci Resolve `.fcpxml` (`~3 KB`) and Adobe Premiere Pro `.xml` (`~40 KB`) timeline files linking directly back to unaltered source camera media via RFC 8089 `file:///C:/...` URIs, alongside an optional standalone H.264/AAC `.mp4` rough cut.
 3. **Exact Rational Frame Arithmetic:** Every timestamp, cut interval, and timeline marker is computed using Python `fractions.Fraction` and exact integer video frame indices—eliminating floating-point drift across `23.976`, `29.97` Drop-Frame/Non-Drop-Frame, `30`, `59.94`, and `60 fps` timelines.
-4. **Lightweight Out-of-the-Box Distribution:** By defaulting to CTranslate2 CPU `int8` inference and downloading Whisper model weights on first launch without symlinks, the signed-ready Windows installer weighs **`105.52 MB`** (`110,641,779` bytes) and runs on standard Windows 10/11 CPUs with zero GPU driver prerequisites.
+4. **Lightweight Out-of-the-Box Distribution:** By defaulting to CTranslate2 CPU `int8` inference and downloading Whisper model weights on first launch without symlinks, the signed-ready Windows installer weighs **`105.52 MB`** (`110,649,258` bytes) and runs on standard Windows 10/11 CPUs with zero GPU driver prerequisites.
 5. **Reversible Human-in-the-Loop Control:** Every automated decision is serialized inside a canonical `CutPlan` schema preserving non-destructive `user_override` toggles (`"keep"` / `"cut"`), full `Ctrl+Z` / `Ctrl+Y` undo history, and instant audio-driven `Skip Cuts: ON` rough-cut playback.
 
 ![Pared Studio v1.0.0 Hero 3-Zone Studio Workspace](../assets/03_hero_active_rough_cut.png)
@@ -202,7 +202,7 @@ Kept utterances are scanned for structural cues and snapped strictly to kept vid
 
 Stress-testing real human and neural talking-head speech exposed two subtle boundary artifacts solved cleanly in Phase 5C.5:
 
-1. **Layer A — Outward Noise-Floor-Adaptive Onset/Offset Expansion (`refine_segment_word_boundaries` Pass 1B in `core/transcriber.py`):** Whisper Dynamic Time Warping (DTW) timestamps frequently lag `30–110 ms` behind voiceless plosives and fricatives (*`"First,"`*, *`"Second,"`*, *`"Moving"`*) and truncate quiet trailing syllables before pauses (*`"Actually,"`* trailing *`"-ly"`*). Following Pass 1 (inward silence-smear trim) and Pass 2 (isolated hesitation island snapping), Pass 1B computes an adaptive threshold `onset_thresh_db = max(-48.0, noise_floor + 10.0)` using `1-frame` (`10 ms`) fricative-dip bridging and walks up to `180 ms` outward until hitting a verified quiet valley—strictly clamped against adjacent words. Because the threshold rides `+10 dB` above the clip's measured 10th-percentile noise floor, it captures soft consonant attacks without ever running away in `-38 dBFS` ambient room noise.
+1. **Layer A — Outward Noise-Floor-Adaptive Onset/Offset & Hesitation Disambiguation (`refine_segment_word_boundaries` in `core/transcriber.py`):** Whisper Dynamic Time Warping (DTW) timestamps frequently lag `30–110 ms` behind voiceless plosives and fricatives (*`"First,"`*, *`"Second,"`*, *`"Moving"`*), truncate quiet trailing syllables before pauses (*`"Actually,"`* trailing *`"-ly"`*), or leave drawn-out `> 0.70 s` hesitation fillers / collapsed `<= 0.02 s` adjacent tokens misaligned. Following Pass 1 (inward silence-smear trim) and Pass 2 (isolated hesitation island snapping up to `1.50 s` across symmetric `0.85 s` windows plus adjacent collapsed-token acoustic separation), Pass 1B computes an adaptive threshold `onset_thresh_db = max(-48.0, noise_floor + 10.0)` using `1-frame` (`10 ms`) fricative-dip bridging and walks up to `180 ms` (`450 ms` for hesitations) outward until hitting a verified quiet valley—strictly clamped against adjacent speech. Because the threshold rides `+10 dB` above the clip's measured 10th-percentile noise floor, it captures soft consonant attacks without ever running away in `-38 dBFS` ambient room noise.
 2. **Layer B — Symmetric Cut-Adjacent Silence-Padding Suppression (`build_cut_plan` Step 3 in `core/cut_plan.py`):** Regions merge under strict priority (`bad_take > filler > silence`), coalescing consecutive retakes across `<= 0.55s` inter-retake gaps and retaining `40 ms` (`1–2` frames) pre-roll before clean takes. When a `Silence` interval directly abuts a `BadTake` or `Filler` cut with zero kept words in between, `build_cut_plan()` suppresses `padding_pre_sec` on `BadTake/Filler → Silence` edges and `padding_post_sec` on `Silence → BadTake/Filler` edges—eliminating **100%** of `2–5` frame orphan flash-frame slivers across all 27 fixture/preset combinations while keeping every cut region independently overridable (`Keep` / `Cut`) in the Script and Waveform UI.
 
 ![Active Skip Cuts Preview and Markers](../assets/04_skip_cuts_preview_active.png)
@@ -346,7 +346,7 @@ Validated entitlements persist atomically (temp file + `os.fsync` + `os.replace`
 ### 8.1 Standalone FFmpeg Compliance & `--onedir` Installer Optimization
 
 - **Strict Separate-Process FFmpeg Distribution:** Pared Studio never statically or dynamically links against FFmpeg libraries (`libavcodec`, `libavformat`, `libavutil`, `libavfilter`, `libswresample`, `libswscale`). Standalone unmodified `ffmpeg.exe` and `ffprobe.exe` (Gyan.dev FFmpeg 9.1 essentials) are invoked exclusively via `subprocess`, accompanied inside `_internal/docs/` and the installer by `THIRD_PARTY_LICENSES.txt` containing LGPL/GPL notices and matching source references.
-- **PyInstaller `--onedir` + Inno Setup 6 Compression:** Avoiding `--onefile` eliminates runtime self-extraction overhead and reduces Windows Defender false positives. Trimming unused PySide6 modules (`87%` reduction: `473.5 MB` → `62.3 MB`), shipping FFmpeg essentials, and compiling with Inno Setup 6 `128 MB` LZMA2 solid deduplication reduced `ParedStudio-Setup-v1.0.0-win64.exe` by `48.6%` (from `205.21 MB` down to **`105.52 MB`** / `110,641,779` bytes; `522.98 MB` uncompressed `--onedir` payload), wired with a provider-agnostic `signtool.exe` release-signing hook and all six offline dark-themed help guides accessible from `⚙ Settings`.
+- **PyInstaller `--onedir` + Inno Setup 6 Compression:** Avoiding `--onefile` eliminates runtime self-extraction overhead and reduces Windows Defender false positives. Trimming unused PySide6 modules (`87%` reduction: `473.5 MB` → `62.3 MB`), shipping FFmpeg essentials, and compiling with Inno Setup 6 `128 MB` LZMA2 solid deduplication reduced `ParedStudio-Setup-v1.0.0-win64.exe` by `48.6%` (from `205.21 MB` down to **`105.52 MB`** / `110,649,258` bytes; `522.98 MB` uncompressed `--onedir` payload), wired with a provider-agnostic `signtool.exe` release-signing hook and all six offline dark-themed help guides accessible from `⚙ Settings`.
 
 ![In-App Dark Markdown NLE Import Guide](../assets/09_help_viewer_nle_guide.png)
 *Figure 10: Built-in Obsidian `MarkdownHelpDialog` rendering offline NLE Import & Verification checklists inside the packaged application.*
@@ -361,8 +361,8 @@ Prior to Phase 6 asset production, `ParedStudio-Setup-v1.0.0-win64.exe` passed e
 - **Locked Checksum Verification (Windows PowerShell):**
   ```powershell
   Get-FileHash .\ParedStudio-Setup-v1.0.0-win64.exe -Algorithm SHA256
-  # Expected SHA256: 1F5DCADEE1843033BC42C27B1233CC6C60D0E7722230A45B035AF3CD0F944F59
-  # Exact Size:      110,641,779 bytes (105.52 MB)
+  # Expected SHA256: D42DCF30C808F7BD8DFAC435516555013681ACAF707752FA40C69411B1DE42E8
+  # Exact Size:      110,649,258 bytes (105.52 MB)
   ```
 
 ### 8.3 Engineering Roadmap Beyond v1.0.0

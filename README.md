@@ -78,8 +78,8 @@ This repository hosts the public documentation, technical whitepaper, verified h
 | :--- | :--- |
 | **Installer Filename** | `ParedStudio-Setup-v1.0.0-win64.exe` *([GitHub Releases](https://github.com/SovereignGrid/Pared_Studio-public/releases) or Polar.sh)* |
 | **Release Version & Status** | `v1.0.0` · **LOCKED** (Windows 10 / 11 64-bit) |
-| **Exact Byte Size** | `110,641,779` bytes (`105.52 MB`) |
-| **SHA-256 Checksum** | `1f5dcadee1843033bc42c27b1233cc6c60d0e7722230a45b035af3cd0f944f59` |
+| **Exact Byte Size** | `110,649,258` bytes (`105.52 MB`) |
+| **SHA-256 Checksum** | `d42dcf30c808f7bd8dfac435516555013681acaf707752fa40c69411b1de42e8` |
 | **Checksum Manifest** | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
 | **Packaging Format** | PyInstaller `--onedir` + Inno Setup 6 (`128 MB` LZMA2 solid) + Standalone FFmpeg 9.1 |
 
@@ -87,7 +87,7 @@ This repository hosts the public documentation, technical whitepaper, verified h
 
 ```powershell
 Get-FileHash .\ParedStudio-Setup-v1.0.0-win64.exe -Algorithm SHA256
-# Expected Hash: 1F5DCADEE1843033BC42C27B1233CC6C60D0E7722230a45B035AF3CD0F944F59
+# Expected Hash: D42DCF30C808F7BD8DFAC435516555013681ACAF707752FA40C69411B1DE42E8
 ```
 
 *(Or compare directly against [`SHA256SUMS.txt`](SHA256SUMS.txt). Exact case-insensitive match guarantees the installer is byte-for-byte authentic.)*
