@@ -12,7 +12,7 @@
 <p align="center">
   <a href="whitepaper/PARED_STUDIO_WHITEPAPER.pdf"><img src="https://img.shields.io/badge/Technical_Whitepaper-v1.0.0_PDF-B9F352?style=for-the-badge&logoColor=0C0D10" alt="Technical Whitepaper PDF" /></a>
   <a href="docs/benchmarks/VERIFIED_BENCHMARKS.md"><img src="https://img.shields.io/badge/4K_Drift-+0.000ms-D8B982?style=for-the-badge" alt="4K Zero Drift" /></a>
-  <a href="SHA256SUMS.txt"><img src="https://img.shields.io/badge/Installer-105.52_MB_Win64-181B22?style=for-the-badge" alt="Windows Installer" /></a>
+  <a href="SHA256SUMS.txt"><img src="https://img.shields.io/badge/Installer-105.53_MB_Win64-181B22?style=for-the-badge" alt="Windows Installer" /></a>
   <a href="https://sovereigngrid.app/products/pared-studio"><img src="https://img.shields.io/badge/Storefront-sovereigngrid.app-5B9BD5?style=for-the-badge" alt="Sovereign Grid Storefront" /></a>
 </p>
 
@@ -62,7 +62,7 @@ Cloud SaaS rough-cut tools force creators to upload multi-gigabyte 4K recordings
   - **Phase 5C.5 Acoustic Boundary Hardening:** Noise-floor-adaptive Pass 1B onset/offset expansion prevents clipped consonant attacks (*"First,"*, *"Moving"*), and symmetric cut-adjacent padding suppression eliminates 100% of 2–5 frame orphan flash-frame slivers.
 - **Spoken `[B-Roll]` & `[Review]` Timeline Markers:** Automatically inserts Blue cutaway cues and Warm Amber review checkpoints snapped strictly to kept video frames.
 - **Non-Destructive NLE Sidecars & Zero-Drift MP4 Preview:** Exports kilobyte-scale DaVinci Resolve `.fcpxml` (`v1.10`/`v1.9`), Adobe Premiere Pro FCP7 `.xml` (`v4`/`v5`), and standalone H.264/AAC `.mp4` rough cuts using exact `fractions.Fraction` frame math and an `O(log K)` balanced BST FFmpeg pipeline (`+0.000ms` to `-0.008ms` cumulative A/V drift across 30+ min 4K timelines).
-- **Crash-Proof Hardware Auto-Detection:** Ships ready out of the box with lightweight quantized CPU `int8` inference (`105.52 MB` installer) and probes NVIDIA CUDA 12 / cuDNN 9 inside an isolated child process before loading models—unlocking GPU acceleration safely without native DLL crashes.
+- **Crash-Proof Hardware Auto-Detection:** Ships ready out of the box with lightweight quantized CPU `int8` inference (`105.53 MB` installer) and probes NVIDIA CUDA 12 / cuDNN 9 inside an isolated child process before loading models—unlocking GPU acceleration safely without native DLL crashes.
 
 <p align="center">
   <img src="assets/11_hardware_badges_offline.png" alt="100% Offline and Automatic CPU/GPU Detection Badges" width="88%" />
@@ -78,8 +78,8 @@ This repository hosts the public documentation, technical whitepaper, verified h
 | :--- | :--- |
 | **Installer Filename** | `ParedStudio-Setup-v1.0.0-win64.exe` *([GitHub Releases](https://github.com/SovereignGrid/Pared_Studio-public/releases) or Polar.sh)* |
 | **Release Version & Status** | `v1.0.0` · **LOCKED** (Windows 10 / 11 64-bit) |
-| **Exact Byte Size** | `110,649,258` bytes (`105.52 MB`) |
-| **SHA-256 Checksum** | `d42dcf30c808f7bd8dfac435516555013681acaf707752fa40c69411b1de42e8` |
+| **Exact Byte Size** | `110,652,597` bytes (`105.53 MB`) |
+| **SHA-256 Checksum** | `307f1ed2ab7caf4985da306f10bb752f47cfc1b2fff16500a08385632864cdcc` |
 | **Checksum Manifest** | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
 | **Packaging Format** | PyInstaller `--onedir` + Inno Setup 6 (`128 MB` LZMA2 solid) + Standalone FFmpeg 9.1 |
 
@@ -87,7 +87,7 @@ This repository hosts the public documentation, technical whitepaper, verified h
 
 ```powershell
 Get-FileHash .\ParedStudio-Setup-v1.0.0-win64.exe -Algorithm SHA256
-# Expected Hash: D42DCF30C808F7BD8DFAC435516555013681ACAF707752FA40C69411B1DE42E8
+# Expected Hash: 307F1ED2AB7CAF4985DA306F10BB752F47CFC1B2FFF16500A08385632864CDCC
 ```
 
 *(Or compare directly against [`SHA256SUMS.txt`](SHA256SUMS.txt). Exact case-insensitive match guarantees the installer is byte-for-byte authentic.)*
